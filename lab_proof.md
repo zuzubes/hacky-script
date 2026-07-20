@@ -1,0 +1,5 @@
+Checkpoint for step 2: ![alt text](image.png)
+CHeckpoint for step 3: ![alt text](image-1.png)
+Checkpoint for step 4: Screenshot of changes done - ![alt text](image-2.png)
+Checkpoint for step 5: Screenshot of errors - ![alt text](image-3.png)
+Checkpoint for step 6: ![alt text](image-4.png)
